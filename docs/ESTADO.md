@@ -5,7 +5,10 @@
 - [x] Repositorio Git y proyecto inicial Expo Router + TypeScript.
 - [x] Documentación y reglas para Codex.
 - [x] Estructura modular, configuración de compilación y plantilla de variables.
-- [ ] Verificar build nativo en dispositivo Android físico.
+- [x] Instalación limpia (`npm ci`), dependencias compatibles (`expo install --check`), TypeScript, lint y 2 pruebas de fundación.
+- [x] Exportación del bundle JavaScript Android (`npm run export:android`).
+- [ ] Configurar CI remota.
+- [ ] Verificar build nativo/APK en emulador o dispositivo Android físico.
 - [ ] Aprobar decisiones pendientes del documento maestro.
 
 ## Próximas historias
