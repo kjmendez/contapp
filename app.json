@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "ContApp",
+    "slug": "contapp",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "contapp",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.kjmendez.contapp",
+      "allowBackup": false
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-sqlite",
+        {
+          "useSQLCipher": true
+        }
+      ],
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
